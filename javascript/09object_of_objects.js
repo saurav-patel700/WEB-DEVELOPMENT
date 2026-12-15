@@ -33,3 +33,10 @@ const classinfo=[
 ];
 // console.log(classinfo[2]);
 // console.log(classinfo[2].name);
+// console.log(Math.random());
+let num=Math.floor(Math.random()*100)+1;
+let num1=Math.floor(Math.random()*5)+20;//21-25
+// console.log(num);
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
